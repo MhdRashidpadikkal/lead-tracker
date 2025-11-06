@@ -186,7 +186,7 @@ export default function AddContact() {
               <Label htmlFor="profile_url">Profile URL</Label>
               <Input
                 id="profile_url"
-                type="url"
+                type="text"
                 value={formData.profile_url}
                 onChange={(e) => setFormData({ ...formData, profile_url: e.target.value })}
                 placeholder="https://..."
